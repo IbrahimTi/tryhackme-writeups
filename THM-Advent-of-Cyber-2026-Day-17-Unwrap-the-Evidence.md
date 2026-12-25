@@ -357,8 +357,6 @@ Important observations:
 
 The hidden file type was identified as a ZIP archive, based on the `binwalk` description.
 
-**[Insert Screenshot 8: Binwalk scan results]**
-
 ### 5.4 Extracting the Password-Protected Archive
 
 The password discovered using `strings` was supplied to the `unzip` command.
